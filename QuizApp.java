@@ -26,7 +26,7 @@ public class QuizApp extends JFrame implements ActionListener {
         {"Red", "Yellow", "Blue", "Green"}
     };
 
-    int[] answers = {0, 2, 1, 2, 3, 1, 2, 1};
+    int[] answers = {0, 2, 1, 2, 3, 0, 2, 1};
     int index = 0;
     int score = 0;
 
